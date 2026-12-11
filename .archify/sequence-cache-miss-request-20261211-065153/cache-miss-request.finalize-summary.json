@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "sequence",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/candidate.json",
+    "sha256": "f31ed79dacbdff3fc0beb4deabe3a3163581b98f056dc59b1a38860313cc3783",
+    "bytes": 2218
+  },
+  "artifact": {
+    "path": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/cache-miss-request.html",
+    "sha256": "5cf2f6540a8ed16d154cf4eb84aa9aa12b0510083badc3958e739d33be049af9",
+    "bytes": 931924
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/cache-miss-request.finalize.json",
+    "summaryReceipt": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/cache-miss-request.finalize-summary.json",
+    "browserCheckReceipt": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/cache-miss-request.browser-check.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2718,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

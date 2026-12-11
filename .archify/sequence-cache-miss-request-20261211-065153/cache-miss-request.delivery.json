@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "0b4a9b87-58d8-4edd-8c4a-1c3e6756a644",
+  "status": "current",
+  "command": "deliver",
+  "type": "sequence",
+  "input": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/candidate.json",
+  "output": "/home/user/archify/.archify/sequence-cache-miss-request-20261211-065153/cache-miss-request.html",
+  "specification": {
+    "sha256": "f31ed79dacbdff3fc0beb4deabe3a3163581b98f056dc59b1a38860313cc3783",
+    "bytes": 2218
+  },
+  "artifact": {
+    "sha256": "5cf2f6540a8ed16d154cf4eb84aa9aa12b0510083badc3958e739d33be049af9",
+    "bytes": 931924
+  }
+}
